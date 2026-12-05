@@ -88,7 +88,7 @@ var q=new URLSearchParams(location.search),k=q.get('p');if(!P[k])k='racing';var 
 function sw(i){i.closest('.gal').querySelector('.big').src=i.src}
 function head(k){var d=P[k];var t=d.short.split(' · ');document.getElementById('mh1').innerHTML=t[0]+' <span>'+t[1]+'</span>';document.getElementById('msub').textContent=d.sub;document.getElementById('mimg').src='img/'+d.hero;
 ['mold','bold'].forEach(function(i){document.getElementById(i).textContent=d.old+' грн'});['mnew','bnew'].forEach(function(i){document.getElementById(i).textContent=d.new+' грн'})}
-function showp(k){cur=k;document.querySelectorAll('.prod').forEach(function(s){s.classList.toggle('hid',s.dataset.k!==k)});document.querySelectorAll('.mc').forEach(function(m){m.classList.toggle('cur',m.dataset.k===k)});head(k);setCart(k,true);document.querySelectorAll('.bx>div').forEach(function(x){x.style.order=x.dataset.k===k?0:1})}
+function showp(k){cur=k;document.querySelectorAll('.prod').forEach(function(s){s.classList.toggle('hid',s.dataset.k!==k)});document.querySelectorAll('.mc').forEach(function(m){m.classList.toggle('cur',m.dataset.k===k)});head(k);setCart(k,true);document.querySelectorAll('.bx>div').forEach(function(x){x.style.display=x.dataset.k===k?'':'none'})}
 function setCart(k,only){document.querySelectorAll('.ci').forEach(function(r){var on=r.dataset.k===k;if(only&&!on&&!r.dataset.user)r.querySelector('.cb').checked=false;if(on)r.querySelector('.cb').checked=true});upd()}
 function pick(k){setCart(k);document.getElementById('order').scrollIntoView({behavior:'smooth'})}
 function qq(b,d){var i=b.parentNode.querySelector('.qn');i.value=Math.max(1,Math.min(9,(+i.value||1)+d));var r=b.closest('.ci');r.querySelector('.cb').checked=true;r.dataset.user=1;upd()}
