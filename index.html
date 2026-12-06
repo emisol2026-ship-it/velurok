@@ -7,7 +7,7 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}body{font-family:Montserrat,Arial,sans-serif;color:#14213d;background:#f3f6fb;line-height:1.5;padding-bottom:78px}
 .w{max-width:560px;margin:0 auto;padding:0 16px}img{max-width:100%;display:block}
-.top{background:#ee4266;color:#fff;text-align:center;font-weight:800;font-size:14px;padding:8px}
+.tick{background:#ee4266;color:#fff;overflow:hidden;white-space:nowrap;font-weight:800;font-size:14px;padding:9px 0;position:sticky;top:0;z-index:40}.tick .tt{display:inline-block;padding-left:100%;animation:tickmv 26s linear infinite}.tick span{margin-right:42px}@keyframes tickmv{from{transform:translateX(0)}to{transform:translateX(-100%)}}@media(prefers-reduced-motion:reduce){.tick .tt{animation:none;padding-left:16px}}
 header{background:linear-gradient(135deg,#0d3b66,#1b5fa3);color:#fff;padding:22px 0 26px}
 header h1{font-size:27px;line-height:1.15;font-weight:900}header h1 span{color:#ffd23f}header .sub{color:#dbe7f5;opacity:1;font-weight:600;margin:6px 0 14px}
 .hi{background:#fff;border-radius:20px;overflow:hidden}
@@ -30,11 +30,11 @@ form{background:#fff;border-radius:20px;padding:18px;box-shadow:0 10px 30px rgba
 form label.f{display:block;font-weight:800;margin:10px 0 4px}form input.t{width:100%;padding:14px;border:2px solid #d4dbe6;border-radius:12px;font:600 17px Montserrat}
 .err{color:#c00;font-weight:700;margin-top:8px;display:none}.note{font-size:13px;color:#5c677d;text-align:center}
 .bar{position:fixed;left:0;right:0;bottom:0;background:#0d3b66;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 14px;z-index:9}.bar s{opacity:.6;font-size:14px}.bar b{display:block;font-size:22px;color:#ffd23f;font-weight:900}.bar a{background:#ffd23f;color:#14213d;font-weight:900;border-radius:30px;padding:12px 22px;text-decoration:none}
-#box{padding-bottom:0}.bx{display:grid;gap:10px}.bx div{background:#fff;border-radius:18px;padding:10px;text-align:center}.bx img{border-radius:12px;margin-bottom:8px}.bx b{font-size:15px}
+#box,#nobox{padding-bottom:0}.bx{display:grid;gap:10px}.bx div{background:#fff;border-radius:18px;padding:10px;text-align:center}.bx img{border-radius:12px;margin-bottom:8px}.bx b{font-size:15px}
 #rev{padding-bottom:0}.rv{display:flex;gap:12px;background:#fff;border-radius:16px;padding:12px;margin-top:12px;align-items:flex-start}.rv>img{width:90px;height:90px;object-fit:cover;border-radius:12px;flex:none}.rh{display:flex;gap:10px;align-items:center;margin-bottom:6px}.av{width:36px;height:36px;border-radius:50%;background:#1b5fa3;color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}.rh small{display:block;color:#5c677d;font-size:13px}
 footer{text-align:center;font-size:13px;color:#5c677d;padding:20px}
 </style></head><body>
-<div class="top">🎄 Новорічна акція: −41% на дитячі гаражі</div>
+<div class="tick" aria-label="Акції"><div class="tt"><span>🎄 Новорічна акція: −41% на дитячі гаражі</span><span>🔥 1110 грн замість 1900 грн</span><span>🚚 Нова пошта 1–3 дні</span><span>💳 Оплата при отриманні, без передоплати</span><span>🎁 Подарунок, який син збере і гратиме годинами</span><span>🎄 Новорічна акція: −41% на дитячі гаражі</span><span>🔥 1110 грн замість 1900 грн</span><span>🚚 Нова пошта 1–3 дні</span><span>💳 Оплата при отриманні, без передоплати</span><span>🎁 Подарунок, який син збере і гратиме годинами</span></div></div>
 <header><div class="w">
 <h1 id="mh1">Гараж RacingCar <span>5 поверхів</span></h1><p class="sub" id="msub"></p>
 <div class="hi"><img id="mimg" src="img/hero-racing.jpg" alt="Дитячий гараж з машинками"></div>
@@ -71,6 +71,9 @@ footer{text-align:center;font-size:13px;color:#5c677d;padding:20px}
 <div class="rv"><img src="img/rv3.jpg" alt="Машинки з гаража Parking Bambi 7158-7" loading="lazy"><div><div class="rh"><span class="av">К</span><div><b>Катя</b><small>Гараж Parking Bambi 7158-7</small></div></div><p>Гараж дійсно якісний, машинки як в описі. Син грається постійно.</p></div></div>
 </div></section>
 <section><div class="w"><h2>Як замовити</h2><div class="steps" style="margin-top:12px"><div><b>1</b>Залиште ім'я та телефон у формі</div><div><b>2</b>Менеджер зателефонує й уточнить деталі</div><div><b>3</b>Відправляємо Новою поштою за 1–3 дні</div><div><b>4</b>Оглядаєте й оплачуєте при отриманні</div></div></div></section>
+<section id="nobox"><div class="w"><h2>Ось такий він зібраний 🚗</h2><p class="sub">Багато поверхів, спуски і машинки, щоб грати годинами</p>
+<div class="bx"><div data-k="racing"><img src="img/r2.jpg" alt="Гараж RacingCar зібраний" loading="lazy"><b>Гараж RacingCar · 5 поверхів</b></div><div data-k="parking"><img src="img/b2.jpg" alt="Гараж Parking зібраний" loading="lazy"><b>Гараж Parking · 3 поверхи</b></div></div>
+</div></section>
 <section id="more"><div class="w"><h2>Можна замовити ще</h2><p class="sub">Додайте другий гараж в одне замовлення</p><div class="mc" data-k="racing"><img src="img/r2.jpg" alt=""><div><b>Гараж RacingCar · 5 поверхів</b><span><s>1900</s> 1110 грн</span><a href="#prod-racing" onclick="showp('racing')">Детальніше</a></div></div><div class="mc" data-k="parking"><img src="img/b1.jpg" alt=""><div><b>Гараж Parking · 3 поверхи</b><span><s>1900</s> 1110 грн</span><a href="#prod-parking" onclick="showp('parking')">Детальніше</a></div></div></div></section>
 <section id="order"><div class="w"><h2 style="margin-bottom:12px">Оформити замовлення</h2>
 <form id="f" novalidate><p style="font-weight:800;margin-bottom:8px">Виберіть гараж (можна обидва):</p><div class="ci" data-k="racing" data-n="Гараж RacingCar Bambi P3033" data-p="1110"><label><input type="checkbox" class="cb"><span>Гараж RacingCar · 5 поверхів<small>1110 грн</small></span></label><div class="q"><button type="button" onclick="qq(this,-1)">−</button><input class="qn" type="number" value="1" min="1" max="9" readonly><button type="button" onclick="qq(this,1)">+</button></div></div><div class="ci" data-k="parking" data-n="Гараж Parking Bambi 7158-7" data-p="1110"><label><input type="checkbox" class="cb"><span>Гараж Parking · 3 поверхи<small>1110 грн</small></span></label><div class="q"><button type="button" onclick="qq(this,-1)">−</button><input class="qn" type="number" value="1" min="1" max="9" readonly><button type="button" onclick="qq(this,1)">+</button></div></div>
